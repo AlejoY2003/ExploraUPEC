@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ hotspot.name }} — Explora UPEC</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <header class="header">
+    <img class="logo" src="{{ url_for('static', filename='images/' + logo) }}" alt="logo">
+    <h1>{{ hotspot.name.upper() }}</h1>
+    <a class="home-btn" href="{{ url_for('index') }}">Inicio</a>
+  </header>
+
+  <main class="container">
+    <div class="punto-wrap">
+      <div class="punto-left">
+        <img src="{{ url_for('static', filename='images/' + hotspot.image) }}" alt="{{ hotspot.name }}">
+      </div>
+      {% if hotspot.has_extended %}
+      <aside class="punto-right">
+        <h2>Información detallada</h2>
+        <div class="info-extendida">
+          {{ info_larga | safe }}
+        </div>
+      </aside>
+      {% endif %}
+    </div>
+
+    <div class="footer">
+      © Universidad Politécnica Estatal del Carchi — Explora UPEC · Mapa interactivo
+    </div>
+  </main>
+</body>
+</html>
