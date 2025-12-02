@@ -79,7 +79,7 @@ hotspots = [
   {
     "id": 8,
     "name": "Auditorio",
-    "label": "AuditorioL",
+    "label": "Auditorio",
     "x": 1280,
     "y": 780,
     "image": "auditorio.jpeg",
