@@ -63,8 +63,8 @@ hotspots = [
   {
     "id": 7,
     "name": "EDIFICIO 7",
-    "x": 760,
-    "y": 385,
+    "x": 460,
+    "y": 520,
     "image": "laboratorio.jpeg",
     "preview": "Ciencias Biológicas · Veterinaria · Biotecnología · Enfermería · Agroalimentario",
     "has_extended": True
@@ -95,7 +95,16 @@ hotspots = [
     "image": "gastrolab.jpeg",
     "preview": "Gastrolab",
     "has_extended": False
-  }
+  },
+  {
+    "id": 11,
+    "name": "Capilla",
+    "x": 200,
+    "y": 520,
+    "image": "capilla.jpg",
+    "preview": "Capilla",
+    "has_extended": False
+  },
 ]
 
 info_extendida = {
@@ -118,7 +127,6 @@ info_extendida = {
 <li>Secretaría General</li>
 <li>Almacén Universitario</li>
 <li>Dirección Financiera</li>
-<li>Contabilidad</li>
 <li>Tesorería</li>
 <li>Proveeduría y bodega</li>
 <li>Sala biblioteca</li>
@@ -126,15 +134,13 @@ info_extendida = {
 
 <h4>PISO 1</h4>
 <ul>
-<li>Dirección Administrativa</li>
 <li>Talento Humano</li>
-<li>Centro de TIC’s</li>
 <li>Infraestructura Física</li>
 <li>Jefatura de Mantenimiento</li>
 <li>Redes y Telecomunicaciones</li>
 <li>Data Center</li>
 <li>Laboratorio Clínico</li>
-<li>Centro Médico</li>
+<li>Dispensario Médico</li>
 <li>Centro Odontológico</li>
 <li>Cultura y Comunicación</li>
 <li>Bienestar Universitario</li>
