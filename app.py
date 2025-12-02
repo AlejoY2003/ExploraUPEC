@@ -9,6 +9,7 @@ hotspots = [
   {
     "id": 1,
     "name": "EDIFICIO PRINCIPAL",
+    "label": "EDIFICIO PRINCIPAL",
     "x": 1285,
     "y": 1015,
     "image": "principal.jpeg",
@@ -18,6 +19,7 @@ hotspots = [
   {
     "id": 2,
     "name": "EDIFICIO 1",
+    "label": "EDIFICIO 1",
     "x": 945,
     "y": 805,
     "image": "edificio uno.jpeg",
@@ -27,6 +29,7 @@ hotspots = [
   {
     "id": 3,
     "name": "EDIFICIO 2",
+    "label": "EDIFICIO 2",
     "x": 1645,
     "y": 805,
     "image": "edificio dos.jpeg",
@@ -36,6 +39,7 @@ hotspots = [
   {
     "id": 4,
     "name": "EDIFICIO 3",
+    "label": "EDIFICIO 3",
     "x": 650,
     "y": 805,
     "image": "edificio tres.jpeg",
@@ -45,6 +49,7 @@ hotspots = [
   {
     "id": 5,
     "name": "EDIFICIO 4",
+    "label": "EDIFICIO 4",
     "x": 1945,
     "y": 805,
     "image": "edificio cuatro.jpeg",
@@ -54,6 +59,7 @@ hotspots = [
   {
     "id": 6,
     "name": "EDIFICIO DE POSGRADO",
+    "label": "EDIFICIO DE POSTGRADO",
     "x": 285,
     "y": 900,
     "image": "postgrado.jpeg",
@@ -63,6 +69,7 @@ hotspots = [
   {
     "id": 7,
     "name": "EDIFICIO 7",
+    "label": "EDIFICIO 7",
     "x": 460,
     "y": 520,
     "image": "laboratorio.jpeg",
@@ -72,6 +79,7 @@ hotspots = [
   {
     "id": 8,
     "name": "Auditorio",
+    "label": "AuditorioL",
     "x": 1280,
     "y": 780,
     "image": "auditorio.jpeg",
@@ -81,6 +89,7 @@ hotspots = [
   {
     "id": 9,
     "name": "Coliseo 5 de abril",
+    "label": "Coliseo 5 de abril",
     "x": 1810,
     "y": 205,
     "image": "coliseo.jpeg",
@@ -90,6 +99,7 @@ hotspots = [
   {
     "id": 10,
     "name": "Gastrolab",
+    "label": "Gastrolab",
     "x": 345,
     "y": 1095,
     "image": "gastrolab.jpeg",
@@ -99,6 +109,7 @@ hotspots = [
   {
     "id": 11,
     "name": "Capilla",
+    "label": "Capilla",
     "x": 200,
     "y": 520,
     "image": "capilla.jpg",

@@ -22,6 +22,7 @@
            data-y="{{ h.y }}"
            data-title="{{ h.name.upper() }}"
            data-desc="{{ h.preview }}">
+           {{ h.label if h.get('label') else h.name }}
         </a>
       {% endfor %}
     </section>
